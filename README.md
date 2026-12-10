@@ -1,19 +1,22 @@
-# tmsystem_1
+# Douala Road Test
 
-<!-- omgithub:readme:start -->
-## 🚀 Build, play, and remix with OMGithub
+A small, playable, bilingual driving-school arcade game set in Bonamoussadi, Douala. This repository turns the DES driving-school theme into a quick practical-driving exam: steer through four checkpoints, keep your wheels on the road, and stop inside the marked parking bay.
 
-**Remixed using [OMGithub.com](https://go.ondev.store/).**
+## Run locally
 
-[![OMGithub](https://img.shields.io/badge/OMGithub-Open%20project-orange?style=for-the-badge)](https://go.ondev.store/Shoh96/tmsystem_1)
-[![GitHub](https://img.shields.io/badge/GitHub-Source-181717?logo=github&style=for-the-badge)](https://github.com/Shoh96/tmsystem_1)
+Requires Node.js 20 or newer. No third-party packages are needed.
 
-- 🎮 [Open the project](https://go.ondev.store/Shoh96/tmsystem_1).
-- ✨ [Remix this project](https://go.ondev.store/Shoh96/tmsystem_1?remix=1).
-- 💻 [Explore the source](https://github.com/Shoh96/tmsystem_1).
-- 🛠️ [Check build runs](https://github.com/Shoh96/tmsystem_1/actions).
-- 🐛 [Report an issue](https://github.com/Shoh96/tmsystem_1/issues).
-- 👤 [Explore the creator's projects](https://go.ondev.store/Shoh96).
-- 🌍 [Create with OMGithub](https://go.ondev.store/).
-- 🧬 [Explore the remix source](https://github.com/Shoh96/tmsystem_1).
-<!-- omgithub:readme:end -->
+```sh
+npm run dev
+```
+
+Open [http://localhost:3002](http://localhost:3002). Use **↑ / W** to accelerate, **↓ / S** to brake or reverse, **← / A** and **→ / D** to steer, and **P** or **Esc** to pause. On a touch screen use the on-screen controls. Select **FR / EN** to switch languages. `npm test` runs the smoke and client syntax checks.
+
+## What is in the game
+
+- A responsive top-down road course with a hand-drawn Douala neighborhood, learner car, route markers, speed/time/score HUD, and a marked parking bay.
+- Four sequential checkpoints; road-edge penalties and recovery; final low-speed parking to pass.
+- English and French UI, keyboard and touch input, pause/restart, sound toggle, and a 90-second exam.
+- A dependency-free Node static server and smoke tests.
+
+This is an arcade practice game, not a real-world driver-training or road-safety certification tool.
