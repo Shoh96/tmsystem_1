@@ -4,6 +4,7 @@
   "private": true,
   "description": "A lightweight bilingual driving-school arcade game set in Douala, Cameroon.",
   "scripts": {
+    "build": "mkdir -p dist && cp -f index.html dist/index.html",
     "dev": "node server.js",
     "start": "node server.js",
     "test": "node --test"
